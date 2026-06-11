@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediMind AI</title>
+    <link rel="stylesheet" href="SDG.css">
+</head>
+<body>
+    
+    <script src="https://cdn.botpress.cloud/webchat/v3.6/inject.js"></script>
+    <script src="https://files.bpcontent.cloud/2026/06/10/11/20260610114123-QPUL2JVK.js" defer></script>
+    
+
+    <header>
+        <h1>MediMind AI</h1>
+        <p>Smart Health Assistant for Medication Adherence & Wellness Monitoring</p>
+    </header>
+
+    <section class="cards">
+
+        <div class="card">
+            <h2>Medication Reminder</h2>
+
+            <input type="text" id="medicine" placeholder="Medicine Name">
+            <input type="time" id="time">
+
+            <button onclick="addReminder()">Add Reminder</button>
+
+            <ul id="reminderList"></ul>
+        </div>
+
+        <div class="card">
+            <h2>Wellness Dashboard</h2>
+
+            <input type="number" id="sleep" placeholder="Sleep Hours">
+            <input type="number" id="water" placeholder="Water Intake (Litres)">
+            <input type="number" id="exercise" placeholder="Exercise Minutes">
+
+            <button onclick="calculateHealth()">Generate Health Score</button>
+
+            <div id="healthResult"></div>
+        </div>
+
+        <div class="card">
+            <h2>Symptom Analyzer</h2>
+
+            <textarea id="symptoms" placeholder="Enter symptoms..."></textarea>
+
+            <button onclick="analyzeSymptoms()">Analyze</button>
+
+            <div id="analysisResult"></div>
+        </div>
+
+    </section>
+
+    <script src="SDG1.2.js"></script>
+</body>
+</html>
